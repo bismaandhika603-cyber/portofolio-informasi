@@ -18,3 +18,6 @@ berorientasi objek (OOP) menggunakan PHP.
 ## File Proyek
 - laundry.php
 - Laporan OOP Laundry
+## Profil BuktiKarya
+
+https://buktikarya.id/contributors/bisma-andhika-satyatma
